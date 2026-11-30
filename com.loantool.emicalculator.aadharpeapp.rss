@@ -2,7 +2,7 @@
 {
   "is_adshow": true,
   "is_admob": true,
-  "is_update": true,
+  "is_update": false,
   "is_qureka_show": false,
   "is_qureka_btn": false,
   "is_extrascreen": false,
