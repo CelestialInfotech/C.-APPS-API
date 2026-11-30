@@ -1,7 +1,7 @@
 
 {
   "utm": [],
-  "amAppOpen": "ca-app-pub-3940256099942544/9257395921",
+  "amAppOpen": "",
   "amBanner": "ca-app-pub-3940256099942544/6300978111",
   "amRewarded": "ca-app-pub-3940256099942544/5224354917",
   "amInterstitial": [
@@ -32,7 +32,7 @@
   "totalfbClicks": 1,
   "totalfbImpressions": 1,
   "isAdmob": true,
-  "isAdshow": false,
+  "isAdshow": true,
   "isUpdate": false,
   "isQurekaShow": true,
   "isQurekaBtn": true,
