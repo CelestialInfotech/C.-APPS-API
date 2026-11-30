@@ -32,7 +32,7 @@
   "totalfbClicks": 1,
   "totalfbImpressions": 1,
   "isAdmob": true,
-  "isAdshow": true,
+  "isAdshow": false,
   "isUpdate": false,
   "isQurekaShow": true,
   "isQurekaBtn": true,
