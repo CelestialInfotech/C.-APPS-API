@@ -24,8 +24,8 @@
   "ogAmNative": [
     "ca-app-pub-3940256099942544/2247696110"
   ],
-  "click": 4,
-  "backclick": 4,
+  "utmClicks": 2,
+  "organicClicks": 5,
   "totalClicks": 5,
   "totalImpressions": 10,
   "CTR": 0.0,
