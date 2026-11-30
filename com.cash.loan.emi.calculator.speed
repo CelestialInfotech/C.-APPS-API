@@ -1,8 +1,6 @@
 
 {
-  "utm": [
-    "google"
-  ],
+  "utm": [],
   "amAppOpen": "ca-app-pub-3940256099942544/9257395921",
   "amBanner": "ca-app-pub-3940256099942544/6300978111",
   "amRewarded": "ca-app-pub-3940256099942544/5224354917",
@@ -26,10 +24,10 @@
   "ogAmNative": [
     "ca-app-pub-3940256099942544/2247696110"
   ],
-  "click": -1,
-  "backclick": 1,
-  "totalClicks": 1,
-  "totalImpressions": 1,
+  "click": 4,
+  "backclick": 4,
+  "totalClicks": 5,
+  "totalImpressions": 10,
   "CTR": 0.0,
   "totalfbClicks": 1,
   "totalfbImpressions": 1,
