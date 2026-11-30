@@ -1,28 +1,28 @@
 
 {
-  "utm": [],
-  "amAppOpen": "ca-app-pub-3940256099942544/9257395921",
-  "amBanner": "ca-app-pub-3940256099942544/6300978111",
-  "amRewarded": "ca-app-pub-3940256099942544/5224354917",
+  "utm": ["aadharloan"],
+  "amAppOpen": "ca-app-pub-3534303211318862/1885110426",
+  "amBanner": "ca-app-pub-3534303211318862/1135046241",
+  "amRewarded": "ca-app-pub-3534303211318862/5764645683",
   "amInterstitial": [
-    "ca-app-pub-3940256099942544/1033173712"
+    "ca-app-pub-3534303211318862/4687278445"
   ],
   "amBackInterstitial": [
-    "ca-app-pub-3940256099942544/1033173712"
+    "ca-app-pub-3534303211318862/6646482517"
   ],
   "amNative": [
-    "ca-app-pub-3940256099942544/2247696110"
+    "ca-app-pub-3534303211318862/3817139194"
   ],
-  "ogAmAppOpen": "",
-  "ogAmBanner": "ca-app-pub-3940256099942544/6300978111",
+  "ogAmAppOpen": "ca-app-pub-3534303211318862/5349623423",
+  "ogAmBanner": "ca-app-pub-3534303211318862/6945865410",
   "ogAmInterstitial": [
-    "ca-app-pub-3940256099942544/1033173712"
+    "ca-app-pub-3534303211318862/3156820339"
   ],
   "ogAmBackInterstitial": [
-    "ca-app-pub-3940256099942544/1033173712"
+    "ca-app-pub-3534303211318862/5234073359"
   ],
   "ogAmNative": [
-    "ca-app-pub-3940256099942544/2247696110"
+    "ca-app-pub-3534303211318862/5130220865"
   ],
   "utmClicks": 2,
   "organicClicks": 5,
@@ -32,7 +32,7 @@
   "totalfbClicks": 1,
   "totalfbImpressions": 1,
   "isAdmob": true,
-  "isAdshow": false,
+  "isAdshow": true,
   "isUpdate": false,
   "isQurekaShow": true,
   "isQurekaBtn": true,
