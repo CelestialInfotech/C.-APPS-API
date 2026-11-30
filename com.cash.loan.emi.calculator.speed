@@ -1,7 +1,7 @@
 
 {
   "utm": [],
-  "amAppOpen": "",
+  "amAppOpen": "ca-app-pub-3940256099942544/9257395921",
   "amBanner": "ca-app-pub-3940256099942544/6300978111",
   "amRewarded": "ca-app-pub-3940256099942544/5224354917",
   "amInterstitial": [
@@ -13,7 +13,7 @@
   "amNative": [
     "ca-app-pub-3940256099942544/2247696110"
   ],
-  "ogAmAppOpen": "ca-app-pub-3940256099942544/9257395921",
+  "ogAmAppOpen": "",
   "ogAmBanner": "ca-app-pub-3940256099942544/6300978111",
   "ogAmInterstitial": [
     "ca-app-pub-3940256099942544/1033173712"
