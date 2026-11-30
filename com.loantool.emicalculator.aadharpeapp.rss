@@ -2,7 +2,7 @@
 {
   "is_adshow": true,
   "is_admob": true,
-  "is_update": false,
+  "is_update": true,
   "is_qureka_show": false,
   "is_qureka_btn": false,
   "is_extrascreen": false,
@@ -43,7 +43,7 @@
   "privacy_link": "https://aadharpe.loanpeoffer.com/privacy-policy",
   "more_applink": "",
   "emailid": "null",
-  "app_version": "1.0.0",
+  "app_version": "4.0.0",
   "utm": ["aadharloan"],
   "campaignId":["aadharloan"],
   "top_native_template":"large",
